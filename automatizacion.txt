@@ -1,0 +1,4 @@
+Evento: nueva casa registrada
+mensaje : Nueva casa creada por la ia 
+informacion que no debe enviarse: telefonos datos personales
+direcciones

@@ -1,0 +1,5 @@
+1 un ciudadano crea una causa
+2 la causa queda registrada en la base de datos
+3 otros ciudadanos pueden  apoyar la  causa
+4 el sistema cuenta los apoyos
+5 el sistema  genera un documento PDF con la peticion
